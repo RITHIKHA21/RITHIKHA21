@@ -52,6 +52,12 @@
 
 ---
 
+### 📫 Let's connect
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/rithikha21/"><img src="https://img.shields.io/badge/LinkedIn-Rithikha-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+</p>
+
 <p align="center"><b>Thanks for stopping by! ✨</b></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E100FF,100:7F00FF&height=120&section=footer" width="100%"/>
