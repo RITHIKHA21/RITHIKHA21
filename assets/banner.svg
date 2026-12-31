@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Rithikha: a deep dive into machine learning">
+<defs>
+  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#071a33"/><stop offset=".45" stop-color="#050b1d"/><stop offset="1" stop-color="#010104"/></linearGradient>
+  <linearGradient id="neon" x1="0" x2="300" gradientUnits="userSpaceOnUse" spreadMethod="reflect"><stop offset="0" stop-color="#00f0ff"/><stop offset=".5" stop-color="#ff2bd6"/><stop offset="1" stop-color="#8a2bff"/>
+    <animate attributeName="x1" values="0;600" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="300;900" dur="6s" repeatCount="indefinite"/></linearGradient>
+  <filter id="glow" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .5 0"/></filter>
+  <g id="jelly"><path d="M-30 0a30 28 0 0 1 60 0q-10 8-15 0q-7 8-15 0q-7 8-15 0q-8 8-15 0z" fill="currentColor" opacity=".8"/>
+    <path d="M-18 4q-8 20 0 38t-2 30M0 6q10 22 0 40t4 32M18 4q8 18 0 36t4 26" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".6"/></g>
+  <circle id="bubble" r="6" fill="none" stroke="#4fe8ff" stroke-width="1.5"/>
+</defs>
+<style>
+  text { font-family: 'Segoe UI', system-ui, sans-serif; text-anchor: middle; }
+  .ray { animation: sway 7s ease-in-out infinite alternate; transform-origin: 600px -80px; }
+  .rise { animation: rise 9s linear infinite; opacity: 0; }
+  .bob { animation: bob 4s ease-in-out infinite alternate; }
+  .swim { animation: swim 22s linear infinite; }
+  .flicker { animation: flicker 5s infinite; }
+  .weed { animation: weed 4s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: bottom; }
+  @keyframes sway { to { transform: rotate(7deg); } }
+  @keyframes rise { 10% { opacity: .9; } 90% { opacity: .5; } 100% { transform: translateY(-430px); opacity: 0; } }
+  @keyframes bob { to { transform: translateY(-18px); } }
+  @keyframes swim { from { transform: translateX(-160px); } to { transform: translateX(1360px); } }
+  @keyframes flicker { 0%,44%,48%,100% { opacity: 1; } 46% { opacity: .35; } }
+  @keyframes weed { from { transform: skewX(-7deg); } to { transform: skewX(7deg); } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .rise { opacity: .5; } }
+</style>
+<rect width="1200" height="420" rx="18" fill="url(#sea)"/>
+<g class="ray" fill="#3fd8ff" opacity=".05"><path d="M330-60h70L260 420H120zM560-60h60l-10 480h-110zM790-60h80l170 480H900z"/></g>
+
+<g class="swim" fill="#ffb000"><g class="bob"><path d="M0 120q22-20 48 0q-26 20-48 0zm0 0l-18-13v26z"/><circle cx="34" cy="116" r="3" fill="#0a0720"/></g></g>
+<g class="swim" style="animation-delay:-11s" fill="#ff3d7f"><path d="M0 330q18-15 38 0q-20 15-38 0zm0 0l-14-10v20z"/></g>
+
+<g transform="translate(140 170)" color="#ff2bd6" filter="url(#glow)"><g class="bob"><use href="#jelly"/></g></g>
+<g transform="translate(1065 210) scale(1.3)" color="#00f0ff" filter="url(#glow)"><g class="bob" style="animation-delay:-2s"><use href="#jelly"/></g></g>
+
+<!-- neon signs -->
+<g filter="url(#glow)">
+  <text x="600" y="190" font-size="112" font-weight="800" letter-spacing="10" fill="url(#neon)">RITHIKHA</text>
+  <g class="flicker"><rect x="385" y="228" width="430" height="54" rx="27" fill="#0a0720" fill-opacity=".45" stroke="#00f0ff" stroke-width="2.5"/>
+    <text x="600" y="263" font-size="25" fill="#d9fbff" letter-spacing="3">DIVING INTO DEEP LEARNING</text></g>
+</g>
+
+<g fill="#00a884" opacity=".55">
+  <path class="weed" d="M60 420q-14-40 4-72t-2-56q30 30 14 62t6 66z"/>
+  <path class="weed" style="animation-delay:-1.5s" d="M115 420q-10-30 2-50t0-34q22 20 10 42t4 42z"/>
+  <path class="weed" style="animation-delay:-2.5s" d="M1130 420q-14-40 4-72t-2-56q30 30 14 62t6 66z"/>
+</g>
+
+<g transform="translate(250 430)"><use href="#bubble" class="rise"/></g>
+<g transform="translate(330 440) scale(.6)"><use href="#bubble" class="rise" style="animation-delay:-3s"/></g>
+<g transform="translate(520 435) scale(1.4)"><use href="#bubble" class="rise" style="animation-delay:-5s"/></g>
+<g transform="translate(700 430) scale(.8)"><use href="#bubble" class="rise" style="animation-delay:-1s"/></g>
+<g transform="translate(880 440) scale(1.2)"><use href="#bubble" class="rise" style="animation-delay:-7s"/></g>
+<g transform="translate(980 430) scale(.5)"><use href="#bubble" class="rise" style="animation-delay:-4s"/></g>
+
+<rect width="1200" height="420" rx="18" filter="url(#grain)" opacity=".12"/>
+<circle cx="1110" cy="58" r="30" fill="#dfe9ff" opacity=".9"><animate attributeName="r" values="28;33;28" dur="4s" repeatCount="indefinite"/></circle><text x="44" y="46" style="text-anchor:start" font-size="18" letter-spacing="4" fill="#dfe9ff">NIGHT DIVE</text></svg>

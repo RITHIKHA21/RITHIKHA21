@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" role="img" aria-label="Creature of the day: Jellyfish. A jellyfish has no brain, only a net of nerves.">
+<style>text{font-family:'Segoe UI',system-ui,sans-serif}.f{animation:f 3.5s ease-in-out infinite alternate}@keyframes f{from{transform:translate(0,8px) rotate(-5deg)}to{transform:translate(14px,-10px) rotate(5deg)}}
+.g{animation:g 2.5s ease-in-out infinite}@keyframes g{50%{opacity:.35;r:80px}}.b{animation:u 5s linear infinite;opacity:0}@keyframes u{15%{opacity:.8}100%{transform:translateY(-220px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1200" height="210" rx="18" fill="#030612"/>
+<circle class="g" cx="135" cy="105" r="68" fill="#8a2bff" opacity=".2"/>
+<g class="f" style="transform-origin:135px 105px"><text x="135" y="138" font-size="92" text-anchor="middle">🪼</text></g><circle class="b" cx="60" cy="220" r="2" fill="none" stroke="#8ff6ff" style="animation-delay:-0s"/><circle class="b" cx="107" cy="220" r="3" fill="none" stroke="#8ff6ff" style="animation-delay:-1s"/><circle class="b" cx="154" cy="220" r="4" fill="none" stroke="#8ff6ff" style="animation-delay:-2s"/><circle class="b" cx="201" cy="220" r="5" fill="none" stroke="#8ff6ff" style="animation-delay:-3s"/><circle class="b" cx="98" cy="220" r="2" fill="none" stroke="#8ff6ff" style="animation-delay:-4s"/><circle class="b" cx="145" cy="220" r="3" fill="none" stroke="#8ff6ff" style="animation-delay:-5s"/>
+<text x="270" y="62" font-size="18" letter-spacing="4" fill="#00f0ff">CREATURE OF THE DAY</text>
+<text x="270" y="118" font-size="44" font-weight="800" fill="#ff2bd6">Jellyfish</text>
+<text x="270" y="166" font-size="23" fill="#e8fbff">A jellyfish has no brain, only a net of nerves.</text></svg>
