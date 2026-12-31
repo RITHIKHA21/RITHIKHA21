@@ -21,12 +21,12 @@ I like learning by building: I try an idea, break it, work out why, and build it
 <p align="center"><img src="assets/creature.svg" width="100%" alt="Creature of the day"></p>
 
 <!--TODAY:START-->
-**🧠 Today's dive challenge:** What does an activation function add to a network?
+**🧠 Today's dive challenge:** In gradient descent, which way do we step?
 
 <details><summary>Surface the answer</summary>
 <br>
 
-Non-linearity. Without it, stacked layers collapse into one linear function.
+Against the gradient, the direction that lowers the loss.
 
 </details>
 <!--TODAY:END-->
