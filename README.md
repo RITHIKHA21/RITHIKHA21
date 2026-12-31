@@ -4,8 +4,6 @@
 
 <p align="center"><img src="assets/ticker.svg" width="100%" alt="Tools: Python, PyTorch, scikit-learn, Transformers, ChromaDB, FastAPI, Java, JavaScript"></p>
 
-<img src="assets/porthole.svg" align="right" width="260" alt="Rithikha">
-
 ### 🫧 Hi, I'm Rithikha
 
 I'm a third-year Computer Science student who gets happily lost in new things. One week it is how a neural network learns, the next it is how to make a web page feel like an ocean.
@@ -15,8 +13,6 @@ I like learning by building: I try an idea, break it, work out why, and build it
 - 🔭 **Curious about** AI agents, LLMs and the stories hidden in data
 - 🛠️ **Enjoy building** things people can click, play with and use
 - 🌱 **Always** picking up the next tool, and happiest doing it with a team
-
-<br clear="right">
 
 <p align="center"><img src="assets/dive-map.svg" width="100%" alt="My learning path, from NumPy basics to retrieval and agents"></p>
 
