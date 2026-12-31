@@ -70,6 +70,10 @@
   .log ol { list-style: none; padding: 0; max-width: 760px; display: grid; gap: .8rem; }
   .log li { padding: .8rem 1.2rem; border-left: 4px solid #ff2bd6; border-radius: 0 12px 12px 0; background: #05060fbb; }
   @media (prefers-reduced-motion: reduce) { h2, .card, .sign { animation: none; } }
+  .hero h1 { background: none; animation: none; filter: none; color: inherit; perspective: 700px; transform-style: preserve-3d; cursor: pointer; }
+  .has-ocean .hero h1 { filter: none; }
+  .hero h1 span { display: inline-block; color: hsl(var(--h) 100% 68%); will-change: transform;
+    text-shadow: 1px 1px 0 #6a2bd0, 2px 2px 0 #5a22b8, 3px 3px 0 #4a1a9e, 4px 4px 0 #3b1583, 5px 5px 0 #2c1064, 6px 6px 0 #1b0b45, 0 0 30px hsl(var(--h) 100% 60% / .7), 10px 16px 24px #000a; }
 </style>
 </head>
 <body>
@@ -79,8 +83,7 @@
 
 <main>
 <section class="hero" data-bg="#071a33">
-  <h1>RITHIKHA</h1>
-  <p class="sign">DIVING INTO DEEP LEARNING</p>
+  <h1 id="name" aria-label="Rithikha" data-cursor="Click me">RITHIKHA</h1>
   <p>Third-year Computer Science student. Scroll to dive, move to scare the fish, click to light up the water.</p>
 </section>
 
@@ -147,6 +150,21 @@ fetch('https://api.github.com/users/RITHIKHA21/repos?sort=pushed&per_page=12')
 
 const motion = matchMedia('(prefers-reduced-motion: no-preference)').matches;
 const mouse = matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+// the name: split into letters, then animate with GSAP
+const title = document.getElementById('name');
+title.replaceChildren(...[...'RITHIKHA'].map((c, i) => {
+  const s = document.createElement('span');
+  s.textContent = c; s.setAttribute('aria-hidden', 'true'); s.style.setProperty('--h', 185 + i * 19);
+  return s;
+}));
+if (motion && window.gsap) {
+  const chars = title.children;
+  gsap.from(chars, { y: -220, rotationX: -120, rotationZ: () => gsap.utils.random(-35, 35), opacity: 0, duration: 1.6, ease: 'elastic.out(1, .5)', stagger: .09 });
+  gsap.to(chars, { y: -14, duration: 1.4, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 2.4, stagger: { each: .14 } });
+  title.addEventListener('click', () => gsap.to(chars, { rotationY: '+=360', duration: 1.1, ease: 'back.out(1.4)', stagger: .06 }));
+  addEventListener('pointermove', e => gsap.to(title, { rotationY: (e.clientX / innerWidth - .5) * 30, rotationX: (.5 - e.clientY / innerHeight) * 22, duration: .6, overwrite: 'auto' }));
+}
 
 // colour shift
 const io = new IntersectionObserver(es => es.forEach(e => {

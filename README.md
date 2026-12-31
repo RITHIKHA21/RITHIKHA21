@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="Rithikha: diving into deep learning"></p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Rithikha"></p>
 
 <p align="center"><a href="https://rithikha-deep-dive.vercel.app"><img src="assets/dive-button.svg" width="420" alt="Dive into my live 3D ocean"></a></p>
 
@@ -48,7 +48,7 @@ Non-linearity. Without it, stacked layers collapse into one linear function.
 <br>
 <img src="assets/learned.svg" width="100%" alt="Three lessons I learned">
 
-<p><a href="https://algoviz-opal.vercel.app">▶ Try AlgoViz in your browser</a> · <a href="https://github.com/RITHIKHA21/ml-journey">Read my ml-journey notebooks</a> (they follow a course I am learning through)</p>
+<p align="center"><a href="https://algoviz-opal.vercel.app"><img src="assets/btn-algoviz.svg" width="45%" alt="Play with AlgoViz"></a> <a href="https://github.com/RITHIKHA21/ml-journey"><img src="assets/btn-notebooks.svg" width="45%" alt="My course notebooks"></a></p>
 </details>
 
 <details open><summary><b>🐙 How I think</b></summary>
