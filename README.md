@@ -73,8 +73,8 @@ Against the gradient, the direction that lowers the loss.
 ### 📡 Dive log <sub>(updates itself every day)</sub>
 
 <!--LOG:START-->
-- `2026-12-31` **[ml-journey](https://github.com/RITHIKHA21/ml-journey)** · Add cleaned ML coursework
-- `2026-12-31` **[AlgoViz](https://github.com/RITHIKHA21/AlgoViz)** · README: add live demo link and web version notes
+- `2027-01-01` **[ml-journey](https://github.com/RITHIKHA21/ml-journey)** · Add MIT licence
+- `2027-01-01` **[AlgoViz](https://github.com/RITHIKHA21/AlgoViz)** · Add MIT licence
 <!--LOG:END-->
 
 My ML notebooks follow a course I am learning through. I am open to internships, collaborations and hackathons.

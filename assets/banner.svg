@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="Rithikha">
 <defs>
-  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1295ad"/><stop offset=".45" stop-color="#07566c"/><stop offset="1" stop-color="#021a24"/></linearGradient>
+  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b6e86"/><stop offset=".45" stop-color="#064055"/><stop offset="1" stop-color="#021a24"/></linearGradient>
   <linearGradient id="neon" x1="0" x2="300" gradientUnits="userSpaceOnUse" spreadMethod="reflect"><stop offset="0" stop-color="#3fe0e8"/><stop offset=".5" stop-color="#ffd23f"/><stop offset="1" stop-color="#17b890"/>
     <animate attributeName="x1" values="0;600" dur="6s" repeatCount="indefinite"/><animate attributeName="x2" values="300;900" dur="6s" repeatCount="indefinite"/></linearGradient>
   <filter id="glow" x="-30%" y="-50%" width="160%" height="200%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -65,4 +65,4 @@
 <g transform="translate(980 430) scale(.5)"><use href="#bubble" class="rise" style="animation-delay:-4s"/></g>
 
 <rect width="1200" height="420" rx="18" filter="url(#grain)" opacity=".12"/>
-<circle cx="1110" cy="52" r="30" fill="#fff3a8" opacity=".9"><animate attributeName="r" values="28;33;28" dur="4s" repeatCount="indefinite"/></circle><text x="44" y="46" style="text-anchor:start" font-size="18" letter-spacing="4" fill="#fff3a8">MIDDAY DIVE</text></svg>
+<circle cx="1110" cy="58" r="30" fill="#dfe9ff" opacity=".9"><animate attributeName="r" values="28;33;28" dur="4s" repeatCount="indefinite"/></circle><text x="44" y="46" style="text-anchor:start" font-size="18" letter-spacing="4" fill="#dfe9ff">NIGHT DIVE</text></svg>
