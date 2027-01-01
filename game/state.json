@@ -1,0 +1,22 @@
+{
+ "pip": [
+  3,
+  2
+ ],
+ "air": 20,
+ "pearls": 0,
+ "best": 0,
+ "moves": 0,
+ "items": {
+  "3,3": "pearl",
+  "6,3": "pearl",
+  "4,4": "pearl",
+  "6,2": "pearl",
+  "1,2": "jelly",
+  "0,3": "jelly",
+  "0,4": "jelly",
+  "5,2": "jelly",
+  "6,4": "bubble"
+ },
+ "note": "A fresh dive. Make the first move!"
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" role="img" aria-label="THE DEEP: play, learn, repeat">
+<style>text{font-family:'Segoe UI',system-ui,sans-serif}.w{animation:f 6s linear infinite}@keyframes f{to{transform:translateX(-200px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="c"><rect width="1200" height="90" rx="16"/></clipPath><g clip-path="url(#c)"><rect width="1200" height="90" fill="#064055"/>
+<path class="w" fill="#021a24" d="M0 48q50 -18 100 0t100 0q50 -18 100 0t100 0q50 -18 100 0t100 0q50 -18 100 0t100 0q50 -18 100 0t100 0q50 -18 100 0t100 0q50 -18 100 0t100 0q50 -18 100 0t100 0V90H0Z"/></g>
+<text x="36" y="56" font-size="28" font-weight="800" letter-spacing="5" fill="#fff">🔦 THE DEEP</text><text x="1164" y="56" font-size="20" text-anchor="end" fill="#fff">play, learn, repeat</text></svg>

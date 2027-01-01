@@ -8,18 +8,16 @@
 <link rel="icon" href="data:,">
 <style>
   * { box-sizing: border-box; margin: 0; }
-  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #071a33; color: #e8fbff; overflow-x: clip; transition: background-color .8s; line-height: 1.5; }
-  a { color: #00f0ff; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0b6e86; color: #e8fbff; overflow-x: clip; transition: background-color .8s; line-height: 1.5; }
+  a { color: #3fe0e8; }
   section { position: relative; padding: 12vh 6vw; }
-  h2 { font-size: clamp(1.6rem, 4vw, 2.6rem); margin-bottom: 1.5rem; text-shadow: 0 0 18px #00f0ff88; }
-  .sign { display: inline-block; border: 2px solid #00f0ff; border-radius: 99px; padding: .5rem 1.4rem; letter-spacing: .15em; box-shadow: 0 0 18px #00f0ff88, inset 0 0 12px #00f0ff55; }
+  h2 { font-size: clamp(1.6rem, 4vw, 2.6rem); margin-bottom: 1.5rem; text-shadow: 0 0 18px #3fe0e888; }
+  .sign { display: inline-block; border: 2px solid #3fe0e8; border-radius: 99px; padding: .5rem 1.4rem; letter-spacing: .15em; box-shadow: 0 0 18px #3fe0e888, inset 0 0 12px #3fe0e855; }
 
   .hero { min-height: 100vh; display: grid; place-content: center; justify-items: center; text-align: center; gap: 1.5rem; }
-  .hero h1 { font-size: 15vw; line-height: 1.1; font-weight: 900; background: linear-gradient(90deg, #00f0ff, #ff2bd6, #8a2bff, #00f0ff) 0 0 / 300% 100%;
-             -webkit-background-clip: text; background-clip: text; color: transparent; animation: pan 8s linear infinite; }
   @keyframes pan { to { background-position: 150% 0; } }
 
-  .marquee { overflow: hidden; display: flex; white-space: nowrap; font-size: 2rem; font-weight: 700; padding: 1.2rem 0; border-block: 1px solid #00f0ff55; text-shadow: 0 0 14px #ff2bd6; }
+  .marquee { overflow: hidden; display: flex; white-space: nowrap; font-size: 2rem; font-weight: 700; padding: 1.2rem 0; border-block: 1px solid #3fe0e855; text-shadow: 0 0 14px #ffd23f; }
   .marquee > div { display: flex; flex-shrink: 0; min-width: 100%; justify-content: space-around; gap: 3rem; padding-right: 3rem; animation: slide 22s linear infinite; }
   .marquee:hover > div { animation-play-state: paused; }
   @keyframes slide { to { transform: translateX(-100%); } }
@@ -27,16 +25,16 @@
   .descent { min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 1rem; text-align: center; }
 
   .layers article { position: sticky; top: calc(10vh + var(--i) * 3.5rem); min-height: 55vh; margin-bottom: 12vh; border-radius: 20px; padding: 1.5rem 2rem;
-                    background: var(--c); border: 1px solid #00f0ff66; box-shadow: 0 -10px 40px #000a; }
+                    background: var(--c); border: 1px solid #3fe0e866; box-shadow: 0 -10px 40px #000a; }
   .layers h3 { font-size: 1.5rem; }
 
   .side { padding: 0; height: 100vh; overflow: clip; }
   .side h2 { position: absolute; top: 6vh; left: 6vw; }
   .track { display: flex; width: max-content; height: 100%; gap: 3vw; padding: 18vh 6vw 8vh; }
-  .card { width: min(80vw, 420px); border-radius: 20px; padding: 2rem; display: flex; flex-direction: column; gap: 1rem; background: linear-gradient(160deg, #101c3d, #05060f);
-          border: 1px solid #ff2bd666; box-shadow: 0 0 30px #8a2bff44; transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .15s; }
+  .card { width: min(80vw, 420px); border-radius: 20px; padding: 2rem; display: flex; flex-direction: column; gap: 1rem; background: linear-gradient(160deg, #0a4a5c, #042430);
+          border: 1px solid #ffd23f66; box-shadow: 0 0 30px #17b89044; transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform .15s; }
   .card h3 { font-size: 1.6rem; }
-  .card b { font-size: 2.6rem; color: #ff2bd6; text-shadow: 0 0 16px #ff2bd6aa; }
+  .card b { font-size: 2.6rem; color: #ffd23f; text-shadow: 0 0 16px #ffd23faa; }
   .card a { margin-top: auto; }
   .card a + a { margin-top: 0; }
 
@@ -47,7 +45,6 @@
            background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
            animation: grain .6s steps(4) infinite; }
   @keyframes grain { 25% { transform: translate(3%, -4%); } 50% { transform: translate(-4%, 2%); } 75% { transform: translate(2%, 4%); } }
-  .label { position: fixed; left: 0; top: 0; z-index: 99; pointer-events: none; padding: .35rem .9rem; border-radius: 99px; background: #00f0ff; color: #010104; font-weight: 700; opacity: 0; transition: opacity .2s; }
 
   @media (prefers-reduced-motion: reduce) {
     .hero h1, .marquee > div, .grain { animation: none; }
@@ -56,35 +53,63 @@
   }
   #ocean { position: fixed; inset: 0; z-index: -1; display: block; }
   main { text-shadow: 0 2px 10px #000c; }
-  .hero h1 { text-shadow: none; filter: drop-shadow(0 0 22px #00f0ff88); }
-  .hud { position: fixed; right: 1.2rem; bottom: 1rem; z-index: 80; padding: .4rem 1rem; border: 1px solid #00f0ff88; border-radius: 99px; background: #01040ecc; color: #00f0ff; font-weight: 800; font-variant-numeric: tabular-nums; box-shadow: 0 0 16px #00f0ff55; }
+  .hud { position: fixed; right: 1.2rem; bottom: 1rem; z-index: 80; padding: .4rem 1rem; border: 1px solid #3fe0e888; border-radius: 99px; background: #021a24cc; color: #3fe0e8; font-weight: 800; font-variant-numeric: tabular-nums; box-shadow: 0 0 16px #3fe0e855; }
   .has-ocean .layers article { background: color-mix(in srgb, var(--c) 68%, transparent); backdrop-filter: blur(10px); }
-  .has-ocean .card { background: linear-gradient(160deg, #101c3daa, #05060fbb); backdrop-filter: blur(10px); }
+  .has-ocean .card { background: linear-gradient(160deg, #0a4a5caa, #042430bb); backdrop-filter: blur(10px); }
   .descent h2 { font-size: clamp(2rem, 7vw, 5rem); }
-  h2 { background: linear-gradient(90deg, #00f0ff, #ffffff, #ff2bd6, #ffb000, #00f0ff) 0 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; filter: drop-shadow(0 0 12px #00f0ff77); animation: pan 9s linear infinite; }
+  h2 { background: linear-gradient(90deg, #3fe0e8, #ffffff, #ffd23f, #ffb000, #3fe0e8) 0 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; filter: drop-shadow(0 0 12px #3fe0e877); animation: pan 9s linear infinite; }
   @property --spin { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
-  .card { border: 2px solid transparent; background: linear-gradient(#0a1030dd, #05060fdd) padding-box, conic-gradient(from var(--spin), #00f0ff, #8a2bff, #ff2bd6, #ffb000, #00f0ff) border-box !important; animation: spin 6s linear infinite; }
+  .card { border: 2px solid transparent; background: linear-gradient(#073a4add, #042430dd) padding-box, conic-gradient(from var(--spin), #3fe0e8, #17b890, #ffd23f, #ffb000, #3fe0e8) border-box !important; animation: spin 6s linear infinite; }
   @keyframes spin { to { --spin: 360deg; } }
-  .sign { animation: hue 10s linear infinite; }
-  @keyframes hue { to { filter: hue-rotate(360deg); } }
   .log ol { list-style: none; padding: 0; max-width: 760px; display: grid; gap: .8rem; }
-  .log li { padding: .8rem 1.2rem; border-left: 4px solid #ff2bd6; border-radius: 0 12px 12px 0; background: #05060fbb; }
+  .log li { padding: .8rem 1.2rem; border-left: 4px solid #ffd23f; border-radius: 0 12px 12px 0; background: #042430bb; }
   @media (prefers-reduced-motion: reduce) { h2, .card, .sign { animation: none; } }
-  .hero h1 { background: none; animation: none; filter: none; color: inherit; perspective: 700px; transform-style: preserve-3d; cursor: pointer; }
-  .has-ocean .hero h1 { filter: none; }
-  .hero h1 span { display: inline-block; color: hsl(var(--h) 100% 68%); will-change: transform;
-    text-shadow: 1px 1px 0 #6a2bd0, 2px 2px 0 #5a22b8, 3px 3px 0 #4a1a9e, 4px 4px 0 #3b1583, 5px 5px 0 #2c1064, 6px 6px 0 #1b0b45, 0 0 30px hsl(var(--h) 100% 60% / .7), 10px 16px 24px #000a; }
+  .hero h1 { width: min(92vw, 1000px); cursor: pointer; perspective: 700px; }
+  .hero h1 svg { width: 100%; overflow: visible; filter: drop-shadow(0 12px 18px #0008); }
+  #play { text-align: center; }
+  .game { position: relative; max-width: 1000px; height: min(70vh, 560px); margin: 0 auto; border: 3px solid #8ef5c9; border-radius: 24px; overflow: hidden; background: linear-gradient(#19a7c4, #043446); }
+  .game canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+  .bar { position: absolute; top: .8rem; left: 1rem; right: 1rem; display: flex; gap: 1rem; align-items: center; font-weight: 800; pointer-events: none; }
+  .bar meter { flex: 1; height: 1.1rem; }
+  .panel { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: .8rem; padding: 1.5rem; background: #021a24cc; }
+  .panel[hidden] { display: none; }
+  .panel button { font: inherit; font-weight: 800; padding: .6rem 1.4rem; border: 0; border-radius: 99px; background: #ffd23f; color: #042a38; cursor: pointer; max-width: 34rem; }
+  .layers article { overflow: hidden; transform-origin: 50% 0; will-change: transform; }
+  .layers article::before { content: ''; position: absolute; inset: -60%; pointer-events: none; opacity: .5;
+    background: repeating-radial-gradient(ellipse at 30% 40%, transparent 0 34px, #8ef5c922 44px, transparent 56px), repeating-radial-gradient(ellipse at 75% 65%, transparent 0 46px, #ffffff18 58px, transparent 72px);
+    animation: caustic 14s ease-in-out infinite alternate; }
+  .layers article::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .4s;
+    background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), #ffffff2e, transparent 60%); }
+  .layers article:hover::after { opacity: 1; }
+  .layers article > * { position: relative; z-index: 1; }
+  .layers article i { position: absolute; z-index: 0; bottom: -30px; border-radius: 50%; border: 1.5px solid #cffff0; pointer-events: none; animation: lift 7s linear infinite; }
+  @keyframes caustic { to { transform: translate(9%, 6%) rotate(8deg); } }
+  @keyframes lift { 15% { opacity: .7; } to { transform: translate(24px, -62vh); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .layers article::before, .layers article i { animation: none; } .layers article i { display: none; } }
 </style>
 </head>
 <body>
 <div class="hud" aria-hidden="true">Depth <span id="depth">0</span> m</div>
 <div class="grain" aria-hidden="true"></div>
-<div class="label" aria-hidden="true"></div>
 
 <main>
-<section class="hero" data-bg="#071a33">
-  <h1 id="name" aria-label="Rithikha" data-cursor="Click me">RITHIKHA</h1>
-  <p>Third-year Computer Science student. Scroll to dive, move to scare the fish, click to light up the water.</p>
+<section class="hero" data-bg="#0b6e86">
+  <h1 id="name" aria-label="Rithikha"><svg viewBox="200 100 800 210" aria-hidden="true"><style>.w1{animation:flow 5s linear infinite}.w2{animation:flow 8s linear infinite reverse}.w3{animation:flow 12s linear infinite}@keyframes flow{to{transform:translateX(-200px)}}
+.tide{animation:tide 6s cubic-bezier(.45,0,.55,1) infinite alternate}@keyframes tide{from{transform:translateY(14px)}to{transform:translateY(-12px)}}
+.fizz{fill:#fff;opacity:0;animation:fizz linear infinite}@keyframes fizz{20%{opacity:.8}100%{transform:translateY(-110px);opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="nm-web"><text x="600" y="262" text-anchor="middle" font-size="160" font-weight="900" textLength="760" lengthAdjust="spacingAndGlyphs">RITHIKHA</text></clipPath>
+<linearGradient id="deep-web" x1="0" y1="170" x2="0" y2="270" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5cf2a8"/><stop offset=".45" stop-color="#0fae7a"/><stop offset="1" stop-color="#03453a"/></linearGradient>
+<linearGradient id="glass-web" x1="0" y1="140" x2="0" y2="270" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".35" stop-color="#fff" stop-opacity="0"/><stop offset=".9" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".25"/></linearGradient>
+<text x="600" y="262" text-anchor="middle" font-size="160" font-weight="900" textLength="760" lengthAdjust="spacingAndGlyphs" fill="#02241f" opacity=".7">RITHIKHA</text>
+<g clip-path="url(#nm-web)"><g class="tide">
+<path class="w3" fill="#b8ffd9" opacity=".35" d="M-400 188q50 -20 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0V340H-400Z"/>
+<path class="w2" fill="#12c489" opacity=".6" d="M-400 196q50 -26 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0V340H-400Z"/>
+<path class="w1" fill="url(#deep-web)" d="M-400 206q50 -18 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0V340H-400Z"/>
+<path class="w1" fill="none" stroke="#eafff5" stroke-width="3" opacity=".85" d="M-400 206q50 -18 100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0t100 0"/>
+</g><circle class="fizz" cx="250" cy="285" r="2" style="animation-delay:-0.0s;animation-duration:3s"/><circle class="fizz" cx="347" cy="285" r="3" style="animation-delay:-0.7s;animation-duration:4s"/><circle class="fizz" cx="444" cy="285" r="4" style="animation-delay:-1.4s;animation-duration:5s"/><circle class="fizz" cx="541" cy="285" r="2" style="animation-delay:-2.1s;animation-duration:6s"/><circle class="fizz" cx="638" cy="285" r="3" style="animation-delay:-2.8s;animation-duration:3s"/><circle class="fizz" cx="735" cy="285" r="4" style="animation-delay:-3.5s;animation-duration:4s"/><circle class="fizz" cx="832" cy="285" r="2" style="animation-delay:-4.2s;animation-duration:5s"/><circle class="fizz" cx="929" cy="285" r="3" style="animation-delay:-4.9s;animation-duration:6s"/><circle class="fizz" cx="326" cy="285" r="4" style="animation-delay:-5.6s;animation-duration:3s"/><circle class="fizz" cx="423" cy="285" r="2" style="animation-delay:-6.3s;animation-duration:4s"/><circle class="fizz" cx="520" cy="285" r="3" style="animation-delay:-7.0s;animation-duration:5s"/><circle class="fizz" cx="617" cy="285" r="4" style="animation-delay:-7.7s;animation-duration:6s"/><circle class="fizz" cx="714" cy="285" r="2" style="animation-delay:-8.4s;animation-duration:3s"/><circle class="fizz" cx="811" cy="285" r="3" style="animation-delay:-9.1s;animation-duration:4s"/><rect x="200" y="130" width="800" height="150" fill="url(#glass-web)"/></g>
+<text x="600" y="262" text-anchor="middle" font-size="160" font-weight="900" textLength="760" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#eafff5" stroke-width="3">RITHIKHA</text></svg></h1>
+  <p>Third-year Computer Science student. Scroll to dive, move to scare the fish, click to light up the water. <a href="#play">Play Pearl Dive</a>.</p>
 </section>
 
 <div class="marquee">
@@ -92,36 +117,45 @@
   <div aria-hidden="true"><span>Python</span><span>PyTorch</span><span>scikit-learn</span><span>Transformers</span><span>ChromaDB</span><span>Java</span></div>
 </div>
 
-<section class="descent" data-bg="#061127">
+<section class="descent" data-bg="#07566c">
   <h2>Dive in</h2>
   <p>From NumPy at the surface to RAG and agents in the deep.</p>
 </section>
 
-<section class="layers" data-bg="#050b1d">
+<section class="layers" data-bg="#064055">
   <h2>Depth layers</h2>
-  <article style="--i:0;--c:#0b2a4a"><h3>Sunlit water: machine learning</h3><p>Regression, KNN and logistic regression written by hand, then SVM, naive Bayes, decision trees and a loan approval project.</p><p><a href="https://github.com/RITHIKHA21/ml-journey" data-cursor="Open">See the notebooks</a></p></article>
-  <article style="--i:1;--c:#0a1a38"><h3>Twilight zone: neural networks</h3><p>A single neuron, then PyTorch networks, a CNN for images and an RNN that reads movie reviews.</p></article>
-  <article style="--i:2;--c:#12082b"><h3>Midnight zone: language and agents</h3><p>A Transformer summarizer, a retrieval pipeline, LLM APIs and reinforcement learning.</p></article>
+  <article style="--i:0;--c:#0b6478"><h3>Sunlit water: machine learning</h3><p>Regression, KNN and logistic regression written by hand, then SVM, naive Bayes, decision trees and a loan approval project.</p><p><a href="https://github.com/RITHIKHA21/ml-journey">See the notebooks</a></p></article>
+  <article style="--i:1;--c:#07485c"><h3>Twilight zone: neural networks</h3><p>A single neuron, then PyTorch networks, a CNN for images and an RNN that reads movie reviews.</p></article>
+  <article style="--i:2;--c:#052c3a"><h3>Midnight zone: language and agents</h3><p>A Transformer summarizer, a retrieval pipeline, LLM APIs and reinforcement learning.</p></article>
 </section>
 
-<section class="side" data-bg="#0a0620" aria-label="Projects">
+<section class="side" data-bg="#05384a" aria-label="Projects">
   <h2>The project reef</h2>
   <div class="track">
-    <div class="card" data-cursor="Explore"><h3>AlgoViz</h3><b>A*</b><p>Java Swing visualizer for sorting, pathfinding and data structures, step by step.</p><a href="https://algoviz-opal.vercel.app">Live demo</a><a href="https://github.com/RITHIKHA21/AlgoViz">View code</a></div>
-    <div class="card" data-cursor="Explore"><h3>Flappy Bird agent</h3><b>DQN</b><p>A deep Q-network in PyTorch with experience replay, learning to play.</p><a href="https://github.com/RITHIKHA21/ml-journey/tree/main/09-reinforcement-learning">View code</a></div>
-    <div class="card" data-cursor="Explore"><h3>RAG pipeline</h3><b>RAG</b><p>Chunks research papers, stores embeddings in ChromaDB and answers from them.</p><a href="https://github.com/RITHIKHA21/ml-journey/tree/main/08-rag-pipeline">View code</a></div>
-    <div class="card" data-cursor="Explore"><h3>Chat summarizer</h3><b>T→t</b><p>A Transformer trained to summarize chat conversations.</p><a href="https://github.com/RITHIKHA21/ml-journey/tree/main/07-text-summarizer">View code</a></div>
-    <div class="card" data-cursor="Explore"><h3>Review sentiment</h3><b>87.4%</b><p>Accuracy of an RNN on movie reviews.</p><a href="https://github.com/RITHIKHA21/ml-journey/tree/main/06-sentiment-rnn">View code</a></div>
-    <div class="card" data-cursor="Explore"><h3>Image classifier</h3><b>75.1%</b><p>Accuracy of a CNN on CIFAR-10.</p><a href="https://github.com/RITHIKHA21/ml-journey/tree/main/05-computer-vision">View code</a></div>
+    <div class="card"><h3>AlgoViz</h3><b>A*</b><p>Java Swing visualizer for sorting, pathfinding and data structures, step by step.</p><a href="https://algoviz-opal.vercel.app">Live demo</a><a href="https://github.com/RITHIKHA21/AlgoViz">View code</a></div>
+    <div class="card"><h3>Flappy Bird agent</h3><b>DQN</b><p>A deep Q-network in PyTorch with experience replay, learning to play.</p><a href="https://github.com/RITHIKHA21/ml-journey/tree/main/09-reinforcement-learning">View code</a></div>
+    <div class="card"><h3>RAG pipeline</h3><b>RAG</b><p>Chunks research papers, stores embeddings in ChromaDB and answers from them.</p><a href="https://github.com/RITHIKHA21/ml-journey/tree/main/08-rag-pipeline">View code</a></div>
+    <div class="card"><h3>Chat summarizer</h3><b>T→t</b><p>A Transformer trained to summarize chat conversations.</p><a href="https://github.com/RITHIKHA21/ml-journey/tree/main/07-text-summarizer">View code</a></div>
+    <div class="card"><h3>Review sentiment</h3><b>87.4%</b><p>Accuracy of an RNN on movie reviews.</p><a href="https://github.com/RITHIKHA21/ml-journey/tree/main/06-sentiment-rnn">View code</a></div>
+    <div class="card"><h3>Image classifier</h3><b>75.1%</b><p>Accuracy of a CNN on CIFAR-10.</p><a href="https://github.com/RITHIKHA21/ml-journey/tree/main/05-computer-vision">View code</a></div>
   </div>
 </section>
 
-<section class="log" data-bg="#05060f">
+<section id="play" data-bg="#043446" aria-label="Pearl Dive game">
+  <h2>Pearl Dive</h2>
+  <p>Steer Pip with your mouse, finger or arrow keys. Grab pearls, dodge jellyfish, pop the ? bubbles to win air back.</p>
+  <div class="game">
+    <div class="bar"><span>Pearls <b id="score">0</b></span><meter id="air" min="0" max="100" low="30" optimum="100" value="100" aria-label="Air left"></meter><span>Best <b id="best">0</b></span></div>
+    <div class="panel" id="panel" aria-live="polite"><p id="msg">Ready to dive?</p><div id="choices"><button type="button">Start diving</button></div></div>
+  </div>
+</section>
+
+<section class="log" data-bg="#042430">
   <h2>Live dive log</h2>
   <ol id="log" aria-live="polite"><li>Listening for signals from GitHub...</li></ol>
 </section>
 
-<section class="surface" data-bg="#010104" data-cursor="Make bubbles">
+<section class="surface" data-bg="#021a24">
   <h2>You reached the sea floor</h2>
   <p>My ML notebooks follow a course I am learning through. I am open to internships, collaborations and hackathons.</p>
   <p><a class="sign" href="https://www.linkedin.com/in/rithikha21/">LinkedIn</a> <a class="sign" href="https://github.com/RITHIKHA21">GitHub</a></p>
@@ -151,19 +185,14 @@ fetch('https://api.github.com/users/RITHIKHA21/repos?sort=pushed&per_page=12')
 const motion = matchMedia('(prefers-reduced-motion: no-preference)').matches;
 const mouse = matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-// the name: split into letters, then animate with GSAP
+// the water-filled name: drops in, tilts toward the pointer, splashes on click
 const title = document.getElementById('name');
-title.replaceChildren(...[...'RITHIKHA'].map((c, i) => {
-  const s = document.createElement('span');
-  s.textContent = c; s.setAttribute('aria-hidden', 'true'); s.style.setProperty('--h', 185 + i * 19);
-  return s;
-}));
 if (motion && window.gsap) {
-  const chars = title.children;
-  gsap.from(chars, { y: -220, rotationX: -120, rotationZ: () => gsap.utils.random(-35, 35), opacity: 0, duration: 1.6, ease: 'elastic.out(1, .5)', stagger: .09 });
-  gsap.to(chars, { y: -14, duration: 1.4, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: 2.4, stagger: { each: .14 } });
-  title.addEventListener('click', () => gsap.to(chars, { rotationY: '+=360', duration: 1.1, ease: 'back.out(1.4)', stagger: .06 }));
-  addEventListener('pointermove', e => gsap.to(title, { rotationY: (e.clientX / innerWidth - .5) * 30, rotationX: (.5 - e.clientY / innerHeight) * 22, duration: .6, overwrite: 'auto' }));
+  gsap.from(title, { y: -120, rotationX: -60, opacity: 0, duration: 2, ease: 'expo.out' });
+  title.addEventListener('click', () => gsap.timeline()
+    .to(title, { scaleX: 1.06, scaleY: .92, duration: .18, ease: 'power2.out' })
+    .to(title, { scaleX: 1, scaleY: 1, duration: 1.4, ease: 'elastic.out(1, .4)' }));
+  addEventListener('pointermove', e => gsap.to(title, { rotationY: (e.clientX / innerWidth - .5) * 18, rotationX: (.5 - e.clientY / innerHeight) * 12, duration: 1.4, ease: 'power3.out', overwrite: 'auto' }));
 }
 
 // colour shift
@@ -171,6 +200,34 @@ const io = new IntersectionObserver(es => es.forEach(e => {
   if (e.isIntersecting) document.body.style.backgroundColor = e.target.dataset.bg;
 }), { rootMargin: '-50% 0px -50% 0px' });
 document.querySelectorAll('[data-bg]').forEach(s => io.observe(s));
+
+// stacked cards: rise in from the deep, sink back as the next one covers them, tilt to the pointer
+const layers = [...document.querySelectorAll('.layers article')];
+if (motion && window.gsap) {
+  layers.forEach(card => {
+    for (let i = 0; i < 9; i++) {
+      const b = card.appendChild(document.createElement('i')), size = gsap.utils.random(6, 22);
+      b.style.cssText = `left:${gsap.utils.random(55, 95)}%;width:${size}px;height:${size}px;animation-delay:-${gsap.utils.random(0, 7)}s`;
+    }
+    card.addEventListener('pointermove', e => {
+      const r = card.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      card.style.setProperty('--mx', x * 100 + '%');
+      card.style.setProperty('--my', y * 100 + '%');
+      gsap.to(card, { rotationY: (x - .5) * 9, duration: .8, ease: 'power3.out' });
+    });
+    card.addEventListener('pointerleave', () => gsap.to(card, { rotationY: 0, duration: 1.2, ease: 'elastic.out(1, .5)' }));
+  });
+  gsap.set(layers, { transformPerspective: 1100 });
+  const clamp = gsap.utils.clamp(0, 1);
+  gsap.ticker.add(() => {
+    const tops = layers.map(c => c.getBoundingClientRect().top);
+    layers.forEach((card, i) => {
+      const rise = clamp((tops[i] - innerHeight * .45) / (innerHeight * .55)); // 1 = still below
+      const sunk = i + 1 < layers.length ? clamp(1 - (tops[i + 1] - tops[i] - 60) / (innerHeight * .5)) : 0; // 1 = covered
+      gsap.set(card, { rotationX: rise * -28 + sunk * 6, scale: 1 - rise * .08 - sunk * (.04 + (layers.length - 2 - i) * .03), filter: `brightness(${1 - sunk * .35})` });
+    });
+  });
+}
 
 // the page stays readable if the CDN scripts fail to load
 if (motion && window.gsap && window.ScrollTrigger) {
@@ -195,16 +252,6 @@ if (motion && window.gsap && window.ScrollTrigger) {
   track.addEventListener('focusin', e => {
     const card = e.target.closest('.card');
     scrollTo(0, reef.scrollTrigger.start + Math.min(distance(), Math.max(0, card.offsetLeft - innerWidth * .1)));
-  });
-}
-
-if (mouse) {
-  const label = document.querySelector('.label');
-  addEventListener('pointermove', e => {
-    const hit = e.target.closest('[data-cursor]');
-    label.style.opacity = hit ? 1 : 0;
-    if (hit) label.textContent = hit.dataset.cursor;
-    label.style.transform = `translate(${e.clientX + 16}px, ${e.clientY + 16}px)`;
   });
 }
 
@@ -255,8 +302,8 @@ renderer.domElement.setAttribute('aria-hidden', 'true');
 document.body.prepend(renderer.domElement);
 
 const scene = new THREE.Scene();
-const water = new THREE.Color('#0d6a91');
-const stops = [[0, '#0d6a91'], [.3, '#063a63'], [.6, '#041538'], [1, '#01030d']].map(([at, c]) => [at, new THREE.Color(c)]);
+const water = new THREE.Color('#19a7c4');
+const stops = [[0, '#19a7c4'], [.3, '#0a6c82'], [.6, '#064055'], [1, '#021a24']].map(([at, c]) => [at, new THREE.Color(c)]);
 scene.background = water;
 scene.fog = new THREE.FogExp2(water, .028);
 const camera = new THREE.PerspectiveCamera(58, innerWidth / innerHeight, .1, 220);
@@ -343,7 +390,7 @@ const snow = drift(small ? 900 : 2200, .1, dot, -.35, .55);
 const bubbles = drift(small ? 60 : 140, .34, ring, 2.2, .6);
 
 // coloured bioluminescent plankton
-const palette = ['#00f0ff', '#ff2bd6', '#8a2bff', '#ffb000', '#35ffa8'].map(c => new THREE.Color(c));
+const palette = ['#3fe0e8', '#ffd23f', '#17b890', '#ffb000', '#35ffa8'].map(c => new THREE.Color(c));
 const glowPoints = (count, size) => {
   const geo = new THREE.BufferGeometry();
   geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(count * 3), 3));
@@ -361,7 +408,7 @@ const plankton = glowPoints(small ? 250 : 600, .28);
 
 // where the pointer is, on the plane just in front of the camera
 const pointer = new THREE.Vector2(9, 9), caster = new THREE.Raycaster(), plane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 0), touch = new THREE.Vector3(999, 999, 0);
-const lantern = new THREE.PointLight('#ff2bd6', 40, 20);
+const lantern = new THREE.PointLight('#ffd23f', 40, 20);
 scene.add(lantern);
 const locate = e => { pointer.set(e.clientX / innerWidth * 2 - 1, 1 - e.clientY / innerHeight * 2); };
 addEventListener('pointermove', locate, { passive: true });
@@ -448,7 +495,7 @@ const schools = [
   school(40 * n, '#9fd8e8', -2, 12, -6, .22, .75),
   school(26 * n, '#ffb347', -20, 10, -3, -.28, .6),
   school(50 * n, '#8fb6ff', -38, 14, -8, .18, .55),
-  school(18 * n, '#ff4f9a', -62, 9, -2, -.24, .7),
+  school(18 * n, '#ff9f45', -62, 9, -2, -.24, .7),
   school(30 * n, '#3fe8ff', -88, 12, -7, .2, .45),
 ];
 
@@ -487,8 +534,8 @@ function jelly(colour, x, y, z, s) {
   };
 }
 const jellies = [
-  jelly('#ff2bd6', -9, -30, -3, 1.3), jelly('#00f0ff', 10, -48, -5, 1.7), jelly('#8a2bff', -7, -57, 1, .9),
-  jelly('#00f0ff', 8, -72, 0, 1), jelly('#ff2bd6', -11, -84, -6, 2), jelly('#8a2bff', 6, -98, -4, 1.4),
+  jelly('#ffd23f', -9, -30, -3, 1.3), jelly('#3fe0e8', 10, -48, -5, 1.7), jelly('#17b890', -7, -57, 1, .9),
+  jelly('#3fe0e8', 8, -72, 0, 1), jelly('#ffd23f', -11, -84, -6, 2), jelly('#17b890', 6, -98, -4, 1.4),
 ];
 
 // manta ray: a flat diamond whose wings flap
@@ -587,7 +634,7 @@ for (let i = 0; i < (small ? 30 : 70); i++) {
 // branching coral with glowing tips
 const stem = new THREE.CylinderGeometry(.06, .11, 1, 7).translate(0, .5, 0);
 const tip = new THREE.SphereGeometry(.11, 10, 8);
-const corals = ['#ff2bd6', '#00f0ff', '#8a2bff', '#ffb000'].map(c => new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: .7, roughness: .6 }));
+const corals = ['#ffd23f', '#3fe0e8', '#17b890', '#ffb000'].map(c => new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: .7, roughness: .6 }));
 function branch(parent, mat, length, level) {
   const limb = new THREE.Mesh(stem, mat);
   limb.scale.set(level / 3, length, level / 3);
@@ -659,18 +706,18 @@ function frame(now) {
   caster.setFromCamera(pointer, camera);
   if (!caster.ray.intersectPlane(plane, touch) || Math.abs(pointer.x) > 1) touch.set(999, 999, 0);
   lantern.position.set(touch.x === 999 ? 0 : touch.x, touch.x === 999 ? camera.position.y : touch.y, 3);
-  lantern.color.setHSL((time.value * .05) % 1, 1, .6);
-  sparkle(dt);
+    sparkle(dt);
   schools.forEach(s => s());
   jellies.forEach(j => j());
   flyManta();
   snow(still ? 0 : dt);
   bubbles(still ? 0 : dt);
-  composer.render();
+  if (!window.gamePlaying) composer.render(); // the game gets the whole GPU while you play
   if (!still) requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
 document.documentElement.classList.add('has-ocean');
 </script>
+<script type="module" src="game.js"></script>
 </body>
 </html>

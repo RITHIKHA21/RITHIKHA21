@@ -1,9 +1,8 @@
 name: Update the ocean
 on:
   schedule:
-    # just after midnight, 5am, 11am, 4pm and 7pm India time
-    - cron: "35 18,23 * * *"
-    - cron: "35 5,10,13 * * *"
+    # every three hours, off the busy top of the hour: GitHub can delay or drop a run, so there are spares
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,13 +11,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python scripts/daily.py
-      - run: python scripts/dive_log.py
-        env:
+      - env:
           GITHUB_TOKEN: ${{ github.token }}
-      - run: |
-          git diff --quiet && exit 0
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update the ocean"
-          git push
+          for try in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python scripts/daily.py
+            python scripts/dive_log.py || echo "dive log skipped, the creature still updates"
+            git diff --quiet && exit 0
+            git commit -qam "Update the ocean" && git push -q origin HEAD:main && exit 0
+            sleep $((try * 10))
+          done
+          exit 1

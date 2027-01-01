@@ -1,0 +1,33 @@
+name: Play Pearl Dive
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+jobs:
+  move:
+    if: startsWith(github.event.issue.title, 'dive|')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move Pip
+        env:
+          TITLE: ${{ github.event.issue.title }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # if another move or the daily update pushed first, replay on top of it
+          for try in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python scripts/game.py
+            git add README.md assets/board.svg game/state.json
+            git commit -qm "Pip swims" && git push -q origin HEAD:main && exit 0
+            sleep $((try * 3))
+          done
+          exit 1
+      - name: Close the move
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY" --comment "Pip moved! Refresh my profile to see the board."
